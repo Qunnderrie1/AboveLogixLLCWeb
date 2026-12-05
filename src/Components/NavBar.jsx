@@ -8,7 +8,7 @@ const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
 
     const links = [
-        { name: "Home", href: "/AboveLogixLLCWeb/Home" },
+        { name: "Home", href: "/AboveLogixLLCWeb/home" },
         { name: "Portfolio", href: "/AboveLogixLLCWeb/portfolio" },
         { name: "Pricing", href: "/AboveLogixLLCWeb/pricing" },
         { name: "FAQ", href: "/AboveLogixLLCWeb/faq" },
