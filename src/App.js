@@ -16,11 +16,11 @@ function App() {
     <div className="bg-primary-dark">
       <NavBar />
       <Routes>
-        <Route path="AboveLogixLLCWeb" element={<Home />} />
-        <Route path="AboveLogixLLCWeb/portfolio" element={<Portfolio />} />
-        <Route path="AboveLogixLLCWeb/pricing" element={<Pricing />} />
-        <Route path="AboveLogixLLCWeb/faq" element={<FAQ />} />
-        <Route path="AboveLogixLLCWeb/about" element={<About />} />
+        <Route path="/" element={<Home />} />
+        <Route path="/portfolio" element={<Portfolio />} />
+        <Route path="/pricing" element={<Pricing />} />
+        <Route path="/faq" element={<FAQ />} />
+        <Route path="/about" element={<About />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
       <Footer />

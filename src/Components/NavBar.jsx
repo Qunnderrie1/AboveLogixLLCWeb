@@ -9,11 +9,11 @@ const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
 
     const links = [
-        { name: "Home", href: "/AboveLogixLLCWeb" },
-        { name: "Portfolio", href: "/AboveLogixLLCWeb/portfolio" },
-        { name: "Pricing", href: "/AboveLogixLLCWeb/pricing" },
-        { name: "FAQ", href: "/AboveLogixLLCWeb/faq" },
-        { name: "About", href: "/AboveLogixLLCWeb/about" },
+        { name: "Home", href: "/" },
+        { name: "Portfolio", href: "/portfolio" },
+        { name: "Pricing", href: "/pricing" },
+        { name: "FAQ", href: "/faq" },
+        { name: "About", href: "/about" },
     ];
 
     return (
@@ -22,7 +22,7 @@ const Navbar = () => {
         justify-between px-2">
 
                 {/* Logo */}
-                <Link href="/AboveLogixLLCWeb" className="flex items-center gap-2">
+                <Link to="/" className="flex items-center gap-2">
                     <img
                         src={logo}
                         alt="Above LogiX"
