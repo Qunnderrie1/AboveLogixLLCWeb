@@ -8,7 +8,7 @@ const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
 
     const links = [
-        { name: "Home", href: "/AboveLogixLLCWeb/home" },
+        { name: "Home", href: "/AboveLogixLLCWeb" },
         { name: "Portfolio", href: "/AboveLogixLLCWeb/portfolio" },
         { name: "Pricing", href: "/AboveLogixLLCWeb/pricing" },
         { name: "FAQ", href: "/AboveLogixLLCWeb/faq" },
@@ -25,12 +25,12 @@ const Navbar = () => {
                     <img
                         src={logo}
                         alt="Above LogiX"
-                        className="w-2 object-contain md:w-10"
+                        className="w-8 object-contain md:w-10"
                     />
                 </a>
 
                 {/* Desktop Navigation */}
-                <div className="hidden items-center gap-8 lg:flex">
+                <div className="hidden items-center gap-8 lg:flex justify-center">
                     {links.map((link) => (
                         <a
                             key={link.name}
@@ -68,7 +68,7 @@ const Navbar = () => {
 
             {/* Mobile Navigation */}
             {isOpen && (
-                <div className="absolute left-0 right-0 top-full
+                <div className="absolute h-[100vh] left-0 right-0  top-full
           flex flex-col gap-5 border-b border-purple-500/30
           bg-[#08051c] p-6 lg:hidden">
 
@@ -77,7 +77,7 @@ const Navbar = () => {
                             key={link.name}
                             href={link.href}
                             onClick={() => setIsOpen(false)}
-                            className="text-white hover:text-orange-400"
+                            className="text-white hover:text-orange-400 text-center "
                         >
                             {link.name}
                         </a>
@@ -87,7 +87,7 @@ const Navbar = () => {
                         href="#contact"
                         onClick={() => setIsOpen(false)}
                         className="rounded-full bg-gradient-to-r
-              from-purple-600 to-orange-500 py-3
+              from-purple-600 to-orange-500 py-3 mt-10
               text-center font-semibold text-white"
                     >
                         Start Project

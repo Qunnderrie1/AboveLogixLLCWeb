@@ -16,7 +16,7 @@ function App() {
     <div className="bg-primary-dark">
       <NavBar />
       <Routes>
-        <Route path="AboveLogixLLCWeb/" element={<Home />} />
+        <Route path="AboveLogixLLCWeb" element={<Home />} />
         <Route path="AboveLogixLLCWeb/portfolio" element={<Portfolio />} />
         <Route path="AboveLogixLLCWeb/pricing" element={<Pricing />} />
         <Route path="AboveLogixLLCWeb/FAQ" element={<FAQ />} />

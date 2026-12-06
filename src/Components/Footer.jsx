@@ -32,7 +32,7 @@ const services = [
 
 const Footer = () => {
     return (
-        <footer className="relative w-full px-6 pt-16">
+        <footer className="relative w-full  px-6 pt-16">
 
             <div className="mx-auto max-w-7xl">
 
