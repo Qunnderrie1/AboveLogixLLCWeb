@@ -28,7 +28,7 @@ const projects = [
 
 const Portfolio = () => {
     return (
-        <section id="portfolio" className="w-full px-6 py-20 md:py-28">
+        <section id="portfolio" className="w-full px-6 py-10 md:py-28">
             <div className="mx-auto max-w-7xl">
 
                 {/* Section Heading */}

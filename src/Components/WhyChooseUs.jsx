@@ -57,7 +57,7 @@ const WhyChooseUs = () => {
     return (
         <section
             id="why-choose-us"
-            className="relative w-full px-6 py-20 md:py-28"
+            className="relative w-full px-6 py-10 md:py-20"
         >
             <div className="mx-auto max-w-7xl">
 
