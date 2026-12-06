@@ -74,25 +74,25 @@ const Navbar = () => {
           bg-[#08051c] p-6 lg:hidden">
 
                     {links.map((link) => (
-                        <a
+                        <Link
                             key={link.name}
-                            href={link.href}
+                            to={link.href}
                             onClick={() => setIsOpen(false)}
                             className="text-white hover:text-orange-400 text-center "
                         >
                             {link.name}
-                        </a>
+                        </Link>
                     ))}
 
-                    <a
-                        href="#contact"
+                    <Link
+                        to="#contact"
                         onClick={() => setIsOpen(false)}
                         className="rounded-full bg-gradient-to-r
               from-purple-600 to-orange-500 py-3 mt-10
               text-center font-semibold text-white"
                     >
                         Start Project
-                    </a>
+                    </Link>
                 </div>
             )}
 
