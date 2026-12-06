@@ -35,7 +35,7 @@ const plans = [
         id: 2,
         category: "Standard",
         title: "Business",
-        price: "$999",
+        price: "$999+",
         icon: ChartNoAxesColumnIncreasing,
         popular: true,
         description:

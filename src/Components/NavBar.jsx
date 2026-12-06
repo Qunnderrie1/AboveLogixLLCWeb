@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import logo from '../Images/logo.png'
+import logo from '../Images/App_Logo.png'
 import { useState } from "react";
 import { Menu, X, Rocket } from "lucide-react";
 import { Link } from 'react-router-dom';
@@ -14,6 +14,7 @@ const Navbar = () => {
         { name: "Pricing", href: "/pricing" },
         { name: "FAQ", href: "/faq" },
         { name: "About", href: "/about" },
+        { name: "Contact", href: "/contact" },
     ];
 
     return (

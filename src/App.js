@@ -3,6 +3,7 @@ import Home from "./Pages/Home";
 import FAQ from "./Pages/FAQ";
 import Footer from "./Components/Footer";
 import NavBar from "./Components/NavBar";
+import Contact from "./Components/Contact";
 import './App.css'
 import NotFound from "./Pages/NotFound";
 import Portfolio from "./Components/Portfolio";
@@ -18,6 +19,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/portfolio" element={<Portfolio />} />
+        <Route path="/contact" element={<Contact />} />
         <Route path="/pricing" element={<Pricing />} />
         <Route path="/faq" element={<FAQ />} />
         <Route path="/about" element={<About />} />
