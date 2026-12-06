@@ -1,14 +1,14 @@
 {
   "files": {
-    "main.css": "/AboveLogixLLCWeb/home/static/css/main.e984c65d.css",
-    "main.js": "/AboveLogixLLCWeb/home/static/js/main.46cfe44c.js",
+    "main.css": "/AboveLogixLLCWeb/home/static/css/main.055e9a04.css",
+    "main.js": "/AboveLogixLLCWeb/home/static/js/main.b95b3e56.js",
     "static/media/mockup-1.png": "/AboveLogixLLCWeb/home/static/media/mockup-1.5200c498de6765e55a81.png",
     "index.html": "/AboveLogixLLCWeb/home/index.html",
-    "main.e984c65d.css.map": "/AboveLogixLLCWeb/home/static/css/main.e984c65d.css.map",
-    "main.46cfe44c.js.map": "/AboveLogixLLCWeb/home/static/js/main.46cfe44c.js.map"
+    "main.055e9a04.css.map": "/AboveLogixLLCWeb/home/static/css/main.055e9a04.css.map",
+    "main.b95b3e56.js.map": "/AboveLogixLLCWeb/home/static/js/main.b95b3e56.js.map"
   },
   "entrypoints": [
-    "static/css/main.e984c65d.css",
-    "static/js/main.46cfe44c.js"
+    "static/css/main.055e9a04.css",
+    "static/js/main.b95b3e56.js"
   ]
 }
