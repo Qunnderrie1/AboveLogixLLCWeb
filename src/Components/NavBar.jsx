@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import logo from '../Images/logo.png'
 import { useState } from "react";
 import { Menu, X, Rocket } from "lucide-react";
+import { Link } from 'react-router-dom';
 
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
@@ -21,29 +22,29 @@ const Navbar = () => {
         justify-between px-2">
 
                 {/* Logo */}
-                <a href="#home">
+                <Link href="/AboveLogixLLCWeb" className="flex items-center gap-2">
                     <img
                         src={logo}
                         alt="Above LogiX"
                         className="w-8 object-contain md:w-10"
                     />
-                </a>
+                </Link>
 
                 {/* Desktop Navigation */}
                 <div className="hidden items-center gap-8 lg:flex justify-center">
                     {links.map((link) => (
-                        <a
+                        <Link
                             key={link.name}
-                            href={link.href}
+                            to={link.href}
                             className="text-sm font-medium text-white
                 transition-colors hover:text-orange-400"
                         >
                             {link.name}
-                        </a>
+                        </Link>
                     ))}
 
-                    <a
-                        href="#contact"
+                    <Link
+                        to="#contact"
                         className="flex items-center gap-2 rounded-full
               bg-gradient-to-r from-orange-500 to-purple-600
               px-6 py-3 font-semibold text-white
@@ -51,7 +52,7 @@ const Navbar = () => {
                     >
                         <Rocket size={18} />
                         Start Project
-                    </a>
+                    </Link>
                 </div>
 
                 {/* Mobile Menu Button */}
