@@ -23,18 +23,18 @@ const inputStyle = `
 const Contact = () => {
     const [status, setStatus] = useState("");
     const [isSending, setIsSending] = useState(false);
+    const [formData, setFormData] = useState({
+        firstName: "",
+        lastName: "",
+        phoneNumber: "",
+        email: "",
+        message: ""
+    });
 
-    const handleSubmit = async (event) => {
-        event.preventDefault();
+    const handleSubmit = async (e) => {
+        e.preventDefault();
 
-        const form = event.currentTarget;
-        const formData = Object.fromEntries(
-            new FormData(form).entries()
-        );
-
-        setIsSending(true);
-        setStatus("");
-
+        console.log(formData)
         try {
             const response = await fetch("/api/contact", {
                 method: "POST",
@@ -49,12 +49,22 @@ const Contact = () => {
             }
 
             setStatus("Your message was sent successfully!");
-            form.reset();
+            setFormData({
+                firstName: "",
+                lastName: "",
+                phoneNumber: "",
+                email: "",
+                message: ""
+            });
         } catch (error) {
             setStatus("Unable to send your message. Please try again.");
         } finally {
             setIsSending(false);
         }
+
+        setIsSending(true);
+        setStatus("");
+
     };
 
     return (
@@ -291,6 +301,8 @@ const Contact = () => {
                                         />
 
                                         <input
+                                            onChange={(e) => setFormData({ ...formData, firstName: e.target.value })}
+                                            value={formData.firstName}
                                             type="text"
                                             name="firstName"
                                             placeholder="First Name"
@@ -309,10 +321,12 @@ const Contact = () => {
                                             aria-hidden="true"
                                             className="pointer-events-none
                         absolute left-4 top-1/2
-                        -translate-y-1/2 text-purple-400"
+                        -translate-y-1/2 text-red-400"
                                         />
 
                                         <input
+                                            onChange={(e) => setFormData({ ...formData, lastName: e.target.value })}
+                                            value={formData.lastName}
                                             type="text"
                                             name="lastName"
                                             placeholder="Last Name"
@@ -338,6 +352,8 @@ const Contact = () => {
                                     />
 
                                     <input
+                                        onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                                        value={formData.email}
                                         type="email"
                                         name="email"
                                         placeholder="Email Address"
@@ -361,6 +377,8 @@ const Contact = () => {
                                     />
 
                                     <input
+                                        onChange={(e) => setFormData({ ...formData, phoneNumber: e.target.value })}
+                                        value={formData.phoneNumber}
                                         type="tel"
                                         name="phone"
                                         placeholder="Phone Number (Optional)"
@@ -383,6 +401,8 @@ const Contact = () => {
                                     />
 
                                     <textarea
+                                        onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+                                        value={formData.message}
                                         name="message"
                                         rows={7}
                                         placeholder="How can we help you?"
