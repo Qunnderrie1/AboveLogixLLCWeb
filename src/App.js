@@ -19,8 +19,8 @@ function App() {
         <Route path="AboveLogixLLCWeb" element={<Home />} />
         <Route path="AboveLogixLLCWeb/portfolio" element={<Portfolio />} />
         <Route path="AboveLogixLLCWeb/pricing" element={<Pricing />} />
-        <Route path="AboveLogixLLCWeb/FAQ" element={<FAQ />} />
-        <Route path="AboveLogixLLCWeb/About" element={<About />} />
+        <Route path="AboveLogixLLCWeb/faq" element={<FAQ />} />
+        <Route path="AboveLogixLLCWeb/about" element={<About />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
       <Footer />

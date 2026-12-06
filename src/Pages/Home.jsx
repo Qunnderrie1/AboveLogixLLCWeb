@@ -202,8 +202,6 @@ const Home = () => {
             </motion.div >
             {/* About Section */}
 
-            <BlurCircle width={"300px"} height={"300px"} location={"left-0"} />
-
             {/* Why Choose Us Section */}
             <motion.div
                 ref={ref3}
