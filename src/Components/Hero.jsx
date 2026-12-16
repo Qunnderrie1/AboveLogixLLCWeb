@@ -33,8 +33,6 @@ const services = [
     },
 ];
 
-
-
 const Hero = () => {
     return (
         <section

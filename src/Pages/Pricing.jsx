@@ -2,7 +2,6 @@ import { faCheckCircle } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { useInView } from 'framer-motion';
 import React, { useRef } from 'react'
-import { motion } from 'framer-motion';
 import {
     Laptop,
     ChartNoAxesColumnIncreasing,
@@ -21,7 +20,7 @@ const plans = [
         icon: Laptop,
         popular: false,
         description:
-            "Perfect for small businesses and personal projects.",
+            "Perfect for small businesses and personal websites.",
         features: [
             "1 - 5 Pages Website",
             "Responsive Design",
@@ -422,11 +421,3 @@ const Pricing = () => {
 
 export default Pricing;
 
-
-//    <motion.div
-//             ref={ref1}
-//             initial={{ opacity: 0, y: 100 }}
-//             animate={{ opacity: isInView1 ? 1 : 0, y: isInView1 ? 0 : 100 }}
-//             transition={{ duration: 2, ease: "easeOut" }}
-//             className='h-fit py-20 container'>
-// </motion.div>

@@ -22,13 +22,13 @@ const quickLinks = [
     { name: "FAQ", href: "#faq" },
 ];
 
-const services = [
-    "Web Development",
-    "Mobile App Development",
-    "Custom Software",
-    "Cloud Solutions",
-    "Software Integration",
-];
+// const services = [
+//     "Web Development",
+//     "Mobile App Development",
+//     "Custom Software",
+//     "Cloud Solutions",
+//     "Software Integration",
+// ];
 
 const Footer = () => {
     return (
@@ -151,7 +151,7 @@ const Footer = () => {
                     </div>
 
                     {/* Services */}
-                    <div>
+                    {/* <div>
                         <h3 className="mb-3 text-lg
               font-semibold text-white">
                             Our Services
@@ -176,7 +176,7 @@ const Footer = () => {
                                 </li>
                             ))}
                         </ul>
-                    </div>
+                    </div> */}
 
                     {/* Contact Information */}
                     <div>
