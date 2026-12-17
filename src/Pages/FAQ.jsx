@@ -11,7 +11,6 @@ import {
     ChartNoAxesCombined,
     Headset,
     ChevronDown,
-    MessageCircle,
 } from "lucide-react";
 
 const faqs = [
