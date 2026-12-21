@@ -1,6 +1,6 @@
 import React from 'react'
 import { ArrowUpRight, Globe, CodeXml } from "lucide-react";
-import jobTracker from "../Images/mockup-1.png";
+import jobTracker from "../Images/mockup-3.png";
 import mortgageCalculator from "../Images/mockup-1.png";
 
 const projects = [
@@ -12,18 +12,9 @@ const projects = [
             "A modern job tracking platform designed to help job seekers organize applications, monitor progress, and manage their job search.",
         image: jobTracker,
         technologies: ["React", "JavaScript"],
-        url: "https://jobtrackerwebapp.onrender.com/",
+        url: "https://job-tracker-web-app-q1ez-db0uy7yoz.vercel.app/",
     },
-    {
-        id: 2,
-        title: "Mortgage Calculator",
-        category: "Web Application",
-        description:
-            "An intuitive mortgage calculator that helps users estimate monthly mortgage payments and make informed financial decisions.",
-        image: mortgageCalculator,
-        technologies: ["React", "JavaScript"],
-        url: "https://qunnderrie1.github.io/MortgageCalculatorApp/",
-    },
+
 ];
 
 const Portfolio = () => {

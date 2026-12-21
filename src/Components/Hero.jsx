@@ -8,7 +8,7 @@ import {
     CirclePlay,
 } from "lucide-react";
 
-import mobileMockup from "../Images/mockup-1.png";
+import mobileMockup from "../Images/mockup-3.png";
 
 const services = [
     {
