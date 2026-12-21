@@ -74,7 +74,7 @@ const Footer = () => {
                         </div>
 
                         <a
-                            href="#contact"
+                            href="/contact"
                             className="group inline-flex shrink-0
                 items-center justify-center gap-3
                 rounded-full bg-gradient-to-r
@@ -150,33 +150,6 @@ const Footer = () => {
                         </ul>
                     </div>
 
-                    {/* Services */}
-                    {/* <div>
-                        <h3 className="mb-3 text-lg
-              font-semibold text-white">
-                            Our Services
-                        </h3>
-
-                        <div className="mb-6 h-0.5 w-10
-              bg-gradient-to-r from-purple-500
-              to-orange-500"
-                        />
-
-                        <ul className="space-y-4">
-                            {services.map((service) => (
-                                <li key={service}>
-                                    <a
-                                        href="#services"
-                                        className="text-sm text-gray-400
-                      transition-colors
-                      hover:text-orange-400"
-                                    >
-                                        {service}
-                                    </a>
-                                </li>
-                            ))}
-                        </ul>
-                    </div> */}
 
                     {/* Contact Information */}
                     <div>

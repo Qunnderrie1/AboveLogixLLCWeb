@@ -375,7 +375,7 @@ const Pricing = () => {
                     mt-auto pt-8">
 
                                         <a
-                                            href="#contact"
+                                            href="/contact"
                                             className={`flex w-full items-center
                         justify-center gap-3
                         rounded-2xl px-5 py-3.5
