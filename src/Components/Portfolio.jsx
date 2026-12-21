@@ -12,7 +12,7 @@ const projects = [
             "A modern job tracking platform designed to help job seekers organize applications, monitor progress, and manage their job search.",
         image: jobTracker,
         technologies: ["React", "JavaScript"],
-        url: "https://job-tracker-web-app-q1ez-db0uy7yoz.vercel.app/",
+        url: "https://job-tracker-web-app-q1ez-seven.vercel.app",
     },
 
 ];
